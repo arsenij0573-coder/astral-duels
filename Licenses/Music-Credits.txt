@@ -1,0 +1,16 @@
+Astral Duels — music credits / music processing notice
+
+Sanctuary — Scott Buckley. Released under CC BY 4.0.
+https://www.scottbuckley.com.au/library/sanctuary/
+https://www.scottbuckley.com.au/library/using-this-music/
+https://creativecommons.org/licenses/by/4.0/
+Changes: stereo 44.1 kHz decode, linear gain -7.31 dB, six-second end/head
+crossfade baked into loop, transcoding for WebGL. No compressor/limiter/EQ.
+Attribution does not imply endorsement.
+
+The Celestial Odyssey — Alexey Shishnin, Free Fantasy Music.
+https://alexeyshishnin.itch.io/free-fantasy-music
+Author permits commercial/non-commercial game/video use and own-use editing;
+credit is appreciated. This is the author's royalty-free permission, not CC0.
+Changes: stereo 44.1 kHz, linear gain +0.59 dB, six-second end/head loop
+crossfade, WebGL transcoding. Thank you to the composer.
